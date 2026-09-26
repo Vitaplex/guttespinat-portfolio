@@ -1,13 +1,23 @@
 import os
 from functions import *
-from flask import Flask, jsonify, render_template, abort, request
+from flask import Flask, jsonify, render_template, abort, redirect, request
+
+from redirects import Redirector
 
 app = Flask(__name__)
+redirector = Redirector()
 
 @app.route("/", defaults={"path": ""})
 @app.route("/<path:path>")
 def spa(path):
     return render_template("index.html")
+
+@app.before_request
+def handle_redirects():
+    target = redirector.get_redirect(request.path)
+
+    if target:
+        return redirect(target, code=301)
 
 @app.route("/api/hello")
 def api_hello():

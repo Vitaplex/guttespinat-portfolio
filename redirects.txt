@@ -1,0 +1,2 @@
+"/media/images/index/kurer_appear.jpg":"/static/media/images/index/kurer_appear.jpg"
+"/test":"/static/media/images/index/kurer_appear.jpg"
