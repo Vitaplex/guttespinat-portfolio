@@ -21,7 +21,7 @@ Right now; if you were asked to point towards you, you might put your finger on 
 
 And you would not be wrong - there is an entity here which has a subjective experience, and is able to point towards itself as the center in which that subjective experience takes place.
 
-![Ouroboros](/static/media/images/illusoryself/ouroboros.png)  
+![Ouroboros](/static/media/images/illusoryself/mw_ouroboros.png)  
 _Ouroboros - the entity of self-reference_
 
 ### Going Deeper
@@ -42,7 +42,7 @@ One day you might have certain opinions, reactions and views. Another day you wi
 This bears a striking resemblance to the thought experiment; **The Ship of Theseus**.  
 It poses the question: If all the components of something is gradually replaced over time, will it still be the same thing?  
 This thought experiment can be deemed out of touch with the nature of reality in the sense that the **Ship of Theseus** - the name of the ship, is not the ship! It is a label given to something that humans perceive (with their human senses) as a persisting entity in the physical realm. **The Ship of Theseus never exists**, there is something that able-minded humans perceive as a ship, and the name is something applied to top of the ship-like structure. **It has an identity!**  
-![The Ship of Theseus](/static/media/images/illusoryself/theseusship.jpg)  
+![The Ship of Theseus](/static/media/images/illusoryself/mw_theseusship.jpg)  
 _When is the ship not the same ship anymore? Was **it**, ever **a ship**, to begin with?_
 
 

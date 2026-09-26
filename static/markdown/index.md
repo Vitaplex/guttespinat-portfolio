@@ -4,8 +4,7 @@
 </span>
 
 <big>Hello</big>  
-
-I am a guy working as a software developer.  
+I am a guy working as a software developer. I am also interested in human psychology and philosophy.  
 This page acts as a collection of my practical knowledge and things I find interesting.  
 You probably came here from seeing my level design projects, which is my most "publically prevalent" interest.  
 But, like many things, hobbies and interests are fluid and ever-changing. Currently they include, but are not limited to:
@@ -18,7 +17,7 @@ But, like many things, hobbies and interests are fluid and ever-changing. Curren
 * Music making
 
 ## Personal Projects - Level Design
-I have been interested in level design and environment art for as long as i can remember. I always found the atmosphere of video game environments very intriguing. How a fictional space can evoke a certain feeling and vibe, and how different people interpret the same space. Like how a right-angle corridor with a difference in roof elevation can give one vibe, then   
+I have been interested in level design and environment art for as long as i can remember. I always found the atmosphere of video game environments very intriguing. How a fictional space can evoke a certain feeling and vibe, and how different people interpret the same space. Like how a right-angle corridor with a difference in roof elevation can give off a completely different vibe than a flat roof - same goes for elevation difference in floor elevation.   
 I always create whatever I feel like, and what I think would make sense from a gameplay/experience perspective, rarely based on what I think will be popular.  
 Level design is for me a relaxing hobby, and I enjoy it the most when it is a direct reflection of myself and my mindset at that time.
 
