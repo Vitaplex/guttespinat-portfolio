@@ -217,6 +217,11 @@ a {
     color: var(--gspn-anchor-link);
 }
 
+a[nostyle] {
+    text-decoration: none;
+    color: var(--gspn-text-main);
+}
+
 /* In-page anchor links */
 :is(h1, h2, h3, h4, h5, h6) sup a {
     color: var(--gspn-heading-underline);
@@ -436,6 +441,16 @@ footer.expanded #footer-background {
     border: unset;
 }
 
+.md-responsive-list-table tbody td {
+    transform: translateY(0);
+    transition: transform 0.1s ease-in-out;
+
+}
+
+.md-responsive-list-table tbody td:hover {
+    transform: translateY(-6px);
+}
+
 .md-responsive-list-table table,
 .md-responsive-list-table table th:hover,
 .md-responsive-list-table table td:hover {
@@ -509,6 +524,35 @@ details[open]::details-content {
     opacity: 1;
 }
 
+musing {
+    transform: rotate(random(0deg, 360deg));
+    filter: sepia(50%) saturate(150%) hue-rotate(180deg);
+    opacity: 0.75;
+    display: inherit;
+    position: relative;
+    text-align: center;
+    color: white;
+
+    max-width: 80px;
+
+    img:hover {
+        cursor: pointer;
+        transform: scale(1.1) rotate(+10deg)
+    }
+
+    span {
+        font-size: medium;
+        color: black;
+        position: absolute;
+        width: 200px;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+    span:hover{
+        cursor: pointer;
+    }
+}
 
 .popover-button {
     width: 250px;

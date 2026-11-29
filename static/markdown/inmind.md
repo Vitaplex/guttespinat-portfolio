@@ -1,4 +1,8 @@
+<span style="display:none">
+
 # Into The Mind
+</span>
+
 ![](/static/media/images/inmind/fw_hr01.jpg)
 
 A portfolio webpage is supposed to give insight into a persons skills and interests. I believe that sharing world views, philosophies and perspectives - how the person has learned to navigate this world - can be just as important.
@@ -11,6 +15,10 @@ The articles published here are opinions and views gathered from personal experi
 No AI is involved in the making of these articles
 
 ## Musings...
+<musing>Test text</musing>
+<musing>Test text that is much longer so it breaks and goes out of the text box</musing>
+
+
 <table class="md-responsive-list-table">
 <tr>
 <td>
@@ -88,3 +96,4 @@ No AI is involved in the making of these articles
 </tr>
 
 </table>
+

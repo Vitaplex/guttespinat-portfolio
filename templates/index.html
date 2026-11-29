@@ -8,14 +8,15 @@
 
     <link rel="stylesheet" href="{{ url_for('static', filename='css/custom.css') }}">
     <link rel="icon" href="{{ url_for('static', filename='favicon.ico') }}">
-    <script type="module" src="{{ url_for('static', filename='js/main.js') }}"></script>
     <script type="module" src="{{ url_for('static', filename='js/background.js') }}"></script>
-    <script type="module" src="{{ url_for('static', filename='js/preprocessingpipeline.js') }}"></script>
+    <script type="module" src="{{ url_for('static', filename='js/main.js') }}"></script>
+    <script type="module" src="{{ url_for('static', filename='components/gspnmenu.js') }}"></script>
     <script type="module" src="{{ url_for('static', filename='components/navbar.js') }}"></script>
     <script type="module" src="{{ url_for('static', filename='components/footer.js') }}"></script>
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script defer src="{{ url_for('static', filename='js/matomo-tracking.js') }}"></script>
 </head>
 
 <body>

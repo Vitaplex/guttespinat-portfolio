@@ -73,7 +73,7 @@ Repeat this for how many "layers/colors" of blockquote you want*/
 Pages are written in Markdown, then loaded dynamically based on the name of the HTML file.  
 As the HTML file is loaded, JavaScript fetches the appropriate Markdown-file from a cached **DirectoryListing**
 This is usually quite fast, although an animation is playing as the page is loading. If you reload this page very fast, you might be able to spot it.  
-Pictures inside `<details>`-elements are also lazy loaded, since the main homepage of guttespinat.no contains alot! of pictures!
+Pictures inside `<details>`-elements are also lazy loaded, since some pages contain alot! of pictures!
 
 
 ## The Directory Listing

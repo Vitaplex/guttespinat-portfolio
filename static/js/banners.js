@@ -28,4 +28,8 @@ export const bannerList = [
   '/static/media/banner/banner27.jpg',
   '/static/media/banner/banner28.jpg',
   '/static/media/banner/banner29.jpg',
+  '/static/media/banner/banner30.jpg',
+  '/static/media/banner/banner31.jpg',
+  '/static/media/banner/banner32.jpg',
+  '/static/media/banner/banner33.jpg',
 ];
