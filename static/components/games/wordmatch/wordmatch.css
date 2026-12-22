@@ -4,6 +4,16 @@ input {
     text-transform: uppercase;
 }
 
+label,
+select {
+    display: block;
+    margin: 8px 0 4px;
+}
+
+select {
+    max-width: 100%;
+}
+
 #letter-squares input {
     width: 42px;
     height: 42px;

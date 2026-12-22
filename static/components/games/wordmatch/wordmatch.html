@@ -3,9 +3,18 @@
 </head>
 
 <section>
-    <p id="status"></p>
-    <input autocapitalize="on" id="start-word" type="text" placeholder="Start word">
-    <input autocapitalize="on" id="end-word" type="text" placeholder="End word">
-    <button id="start-game">Start!</button>
-
+    <label for="language">Dictionary</label>
+    <select id="language">
+        <option value="en">English</option>
+        <option value="nob">Norwegian (Bokmål)</option>
+    </select>
+    <p id="status" aria-live="polite"></p>
+    <label for="start-word">Start word</label>
+    <input autocapitalize="on" id="start-word" type="text" list="start-word-suggestions" placeholder="Start word">
+    <datalist id="start-word-suggestions"></datalist>
+    <label for="end-word">End word</label>
+    <input autocapitalize="on" id="end-word" type="text" list="end-word-suggestions" placeholder="End word">
+    <datalist id="end-word-suggestions"></datalist>
+    <hr>
+    <button id="start-game" type="button">Start!</button>
 </section>
