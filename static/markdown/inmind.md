@@ -15,83 +15,29 @@ The articles published here are opinions and views gathered from personal experi
 No AI is involved in the making of these articles
 
 ## Musings...
-<musing>Test text</musing>
-<musing>Test text that is much longer so it breaks and goes out of the text box</musing>
 
+<h4 id="illusoryself"><a href="/inmind/illusoryself"><fancy>... On The Illusory Self</fancy></a></h4>
 
-<table class="md-responsive-list-table">
-<tr>
-<td>
+<h4 id="respectingyourself"><a href="/inmind/respectingyourself"><fancy>... On Respecting Yourself</fancy></a></h4>
 
-> #### **[... On The Illusory Self](/inmind/illusoryself)**
-> How a persons self-image and perception of the world is a mere construct, serving a useful purpose in navigating the world and social settings, but can lead to obstructions.
-</td>
-<td>
+<h4 id="beingdisciplined"><a href="/inmind/beingdisciplined"><fancy>... On Being "Disciplined"</fancy></a></h4>
 
-> #### **[... On Respecting Yourself](/inmind/respectingyourself)**
-> What does it mean to have respect for yourself? And why can self-respect be a powerful tool to a more purposeful and fulfilling life?
-</td>
-</tr>
+<h4 id="healthymind"><a href="/inmind/healthymind"><fancy>... On The Healthy Mind</fancy></a></h4>
 
-<tr>
-<td>
+<h4 id="panickedmind"><a href="/inmind/panickedmind"><fancy>... On the Panicked Mind</fancy></a></h4>
 
-> #### **[... On Being "Disciplined"](/inmind/beingdisciplined)**
-> What does it even mean to be disciplined? How can strictly following a plan or regime both lead to motivation and stagnation?
-</td>
-<td>
+<h4 id="priceofconsciousness"><a href="/inmind/priceofconsciousness"><fancy>... On the Price of Consciousness</fancy></a></h4>
 
-> #### **[... On The Healthy Mind](/inmind/healthymind)**
-> On being aware of yourself and your situation, and acting less out of emotion and conditioned response, and more objectively.
-</td>
-</tr>
-
-<tr>
-<td>
-
-> #### **[... On the Panicked Mind](/inmind/panickedmind)**
-> How does a panicked state feel? And why is it so hard to get sucked in?
-</td>
-<td>
-
-> #### **[... On Living in Convenience](/inmind/livingconvenient)**
-> How distractions keep you from being bored, and present - dulling your senses in convenience.
-</td>
-</tr>
-
-<tr>
-<td>
-
-> #### **[... On the Price of Consciousness](/inmind/priceofconsciousness)**
-> Humans have the unique and amazing ability to be self-aware - but what does this cost, and what does it mean in practice?
-</td>
-<td>
-
-> #### **[... Coming soon](#)**
-> 
-</td>
-</tr>
-</table>
+<musing>What is anything - but the mind?</musing>
+<musing>Nothing lasts - but nothing is lost</musing>
+<musing>You are.<br>...therfore you are</musing>
 
 ## Food Stuffs
-<table class="md-responsive-list-table">
-<tr>
-<td>
-
-> #### **[Chicken Tortellini recipe](/foodstuff/borbelloni)**  
-> Quick, simple and economically viable dinner recipe with minimal preparation and ingredients. Rich in flavor and rich in protein (Anabolic!) guaranteed to satiate!
-</td>
-</tr>
-
-</table>
+<h4><a href="/foodstuff/borbelloni"><fancy>Chicken Tortellini recipe</fancy></a></h4>
 
 ## Technology
-<table class="md-responsive-list-table">
-<tr>
-<td>
 
-> #### **[Dissecting Guttespinat.no](/technology/dissectingguttespinat)**  
-> Dissecting how the guttespinat.no website works.
+<h4><a href="/technology/dissectingguttespinat"><fancy>Dissecting Guttespinat.no</fancy></a></h4>
 </td>
 </tr>
 

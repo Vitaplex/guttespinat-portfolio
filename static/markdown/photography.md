@@ -263,7 +263,7 @@ Highway at night. Trondheim
 </summary>
 
 ### Source
-Ventilation system atop a office building. Trondheim
+Ventilation system atop office building. Trondheim
 ![](/static/media/images/photography//banner18_src.jpg)
 <h3><a id="closeDetails" href="javascript:void(0)">Close</a></h3>
 </details>
@@ -398,7 +398,7 @@ I am not sure!?
 </summary>
 
 ### Source
-Traffic light with branched. Trondgheim.
+Traffic light with branches. Trondheim.
 ![](/static/media/images/photography/banner27_src.jpg)
 <h3><a id="closeDetails" href="javascript:void(0)">Close</a></h3>
 </details>

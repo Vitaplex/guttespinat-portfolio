@@ -88,6 +88,10 @@
     src: url('../media/font/Quicksand-VariableFont_wght.ttf') format('truetype');
 }
 
+@font-face {
+    font-family: 'Fancy';
+    src: url('../media/font/Advercase-Regular.otf') format('opentype');
+}
 
 @keyframes parallax {
     from {
@@ -507,6 +511,31 @@ details.o50 summary {
     opacity: 50%;
 }
 
+h4:has(fancy)::after {
+    content: "";
+    display: unset;
+    height: unset;
+    background-color:unset;
+    opacity: unset;
+}
+
+h4:has(fancy) {
+  line-height: 2.5;
+  border:none;
+  width: 60%;
+}
+
+h4 fancy {
+  padding: 12px 20px;
+}
+
+fancy {
+    font-family: Fancy, 'Times New Roman', Times, serif !important;
+  margin: -16px;      
+  padding: 8px;
+}
+
+
 /* Style the expandable content */
 details::details-content {
     opacity: 0;
@@ -522,36 +551,6 @@ details::details-content {
 details[open]::details-content {
     height: auto;
     opacity: 1;
-}
-
-musing {
-    transform: rotate(random(0deg, 360deg));
-    filter: sepia(50%) saturate(150%) hue-rotate(180deg);
-    opacity: 0.75;
-    display: inherit;
-    position: relative;
-    text-align: center;
-    color: white;
-
-    max-width: 80px;
-
-    img:hover {
-        cursor: pointer;
-        transform: scale(1.1) rotate(+10deg)
-    }
-
-    span {
-        font-size: medium;
-        color: black;
-        position: absolute;
-        width: 200px;
-        top: 50%;
-        left: 50%;
-        transform: translate(-50%, -50%);
-    }
-    span:hover{
-        cursor: pointer;
-    }
 }
 
 .popover-button {

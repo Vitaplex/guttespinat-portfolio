@@ -1,4 +1,12 @@
 export function setup() {
+    const cssPath = "/static/css/musings.css";
+    if (!document.querySelector(`link[href="${cssPath}"]`)) {
+        const link = document.createElement("link");
+        link.rel = "stylesheet";
+        link.href = cssPath;
+        document.head.appendChild(link);
+    }
+
     const musings = document.querySelectorAll("musing");
     console.log(musings);
     if (!musings) return;
@@ -19,6 +27,7 @@ const PAPER_CRUMBS = [
 const MUSING_STOP_MOTION_ANIMATION_FRAMES = [
     // "Frame 1"
     (musing) => {
+        toggleAllMusingClicks();
         setImageFrame(musing, musing.dataset.originalImage);
         setTransform(musing.querySelector("img"), "scaleX", 1);
         setTransform(musing.querySelector("img"), "scaleY", 1);
@@ -38,22 +47,33 @@ const MUSING_STOP_MOTION_ANIMATION_FRAMES = [
     // "Frame 4"
     (musing) => {
         setImageFrame(musing, "paper_open03.png");
-        setTransform(musing.querySelector("img"), "scaleX", 2);
+        setTransform(musing.querySelector("img"), "scaleX", 1.5);
         setMusingText(musing, "");
+        musing.style.zIndex = 16;
     },
     // "Frame 5"
     (musing) => {
+        toggleAllMusingClicks();
         setImageFrame(musing, "paper_open04.png");
         setTransform(musing.querySelector("img"), "scaleX", 1.5);
-        musing.dataset.open = "true";
         setMusingText(musing, musing.dataset.text);
+        musing.style.zIndex = 999;
+        musing.dataset.open = "true";
     },
 ];
 
+function toggleAllMusingClicks() {
+    document.querySelectorAll("musing").forEach(mus => {
+        mus.classList.toggle("disabled");
+    });
+}
+
 function setMusingText(musing, text) {
-    const p = musing.querySelector("span");
-    p.innerText = text;
-    musing.appendChild(p);
+    const width = musing.querySelector("img").getBoundingClientRect().width;
+    const span = musing.querySelector("span");
+    span.style.width = `${width}px`;
+    span.innerText = text;
+    musing.appendChild(span);
 }
 
 function setupMusing(musing) {
@@ -69,22 +89,21 @@ function setupMusing(musing) {
     image.src = randomPaper.at(1);
 
     musing.appendChild(image);
-    musing.addEventListener("click", () => toggleMusing(musing));
-}
-
-function toggleMusing(musing) {
-    if (musing.dataset.open === "true")
-        closeMusing(musing);
-    else
-        openMusing(musing);
+    musing.addEventListener("click", () => openMusing(musing));
+    document.addEventListener("click", (event) => {
+        if (!musing.contains(event.target))
+            closeMusing(musing);
+    });
 }
 
 function openMusing(musing) {
-    playAnimation(MUSING_STOP_MOTION_ANIMATION_FRAMES, ANIMATION_FRAMERATE, musing);
+    if (!musing.dataset.open || musing.dataset.open === "false")
+        playAnimation(MUSING_STOP_MOTION_ANIMATION_FRAMES, ANIMATION_FRAMERATE, musing);
 }
 
 function closeMusing(musing) {
-    playAnimation([...MUSING_STOP_MOTION_ANIMATION_FRAMES].reverse(), ANIMATION_FRAMERATE, musing);
+    if (musing.dataset.open === "true")
+        playAnimation([...MUSING_STOP_MOTION_ANIMATION_FRAMES].reverse(), ANIMATION_FRAMERATE, musing);
 }
 
 function setImageFrame(musing, background) {

@@ -1,0 +1,39 @@
+@font-face {
+    font-family: 'Musings';
+    src: url('../media/font/Advercase-Regular.otf') format('opentype');
+}
+
+
+musing {
+    transform: rotate(random(0deg, 360deg));
+    /* filter: sepia(50%) saturate(150%) hue-rotate(180deg); */
+    display: inline-block;
+    position: relative;
+    text-align: center;
+    color: white;
+
+    max-width: 80px;
+
+    img:hover {
+        cursor: pointer;
+        transform: scale(1.1) rotate(+10deg)
+    }
+
+    span {
+        font-family: 'Musings', 'Times New Roman', Times, serif;
+        font-size: small;
+        line-height: 1.2;
+        color: rgb(59 49 38);
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+    span:hover{
+        cursor: pointer;
+    }
+}
+
+musing.disabled {
+  pointer-events: none;
+}

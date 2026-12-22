@@ -1,5 +1,12 @@
 import { DirectoryLister } from "./directoryLister.js";
 import * as musings from "./musings.js";
+import { doFunStuff } from "./funstuff.js"
+
+import './background.js';
+// Components
+import '../components/navbar.js';
+import '../components/footer.js'
+import '../components/games/wordmatch/wordmatch.js';
 
 const HEADING_IDS = [];
 
@@ -9,7 +16,7 @@ document.addEventListener("DOMContentLoaded", async () => {
             await runPagePreProcessing(window.location);
         }
     });
-    
+
     initDarkMode();
     await initLinkRouting(location);
     await runPagePreProcessing(window.location);
@@ -29,6 +36,8 @@ async function runPagePreProcessing(location) {
     musings.setup();
     document.dispatchEvent(new CustomEvent("guttespinat:pageview"));
     await addBreadCrumbs(location);
+
+    doFunStuff();
 }
 
 async function initLinkRouting(location) {
@@ -174,6 +183,7 @@ async function loadMarkdownContent(location) {
         const response = await fetch(directoryListing.url);
         if (!response.ok) throw new Error("Markdown file not found");
         const md = await response.text();
+
         contentElement.innerHTML = marked.parse(md);
 
         const lastModified = response.headers.get("Last-Modified");
